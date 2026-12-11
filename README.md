@@ -1,6 +1,6 @@
 # cad2scan: does a point-cloud classifier survive a real depth camera?
 
-[![CI](https://github.com/HessamKaveh/3d-pointcloud-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/3d-pointcloud-classification/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465869.svg)](https://doi.org/10.5281/zenodo.24465869)
+[![CI](https://github.com/HessamKaveh/cad2scan/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/cad2scan/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465869.svg)](https://doi.org/10.5281/zenodo.24465869)
 
 Point-cloud classifiers score above 90 % on ModelNet40, whose clouds are sampled from the whole CAD surface. A robot's depth camera sees one side of an object, with noise, flying pixels, holes and whatever lies around it. **`cad2scan`** turns CAD clouds into such scans for training and testing, and cuts real object scans out of SUN RGB-D to check the result against a real camera. The repository also contains the two studies behind it: what the simulator predicts (part 1), and what actually happens on 14,197 real scans (part 2).
 
@@ -11,7 +11,7 @@ Point-cloud classifiers score above 90 % on ModelNet40, whose clouds are sampled
 ## Quickstart
 
 ```bash
-pip install "cad2scan @ git+https://github.com/HessamKaveh/3d-pointcloud-classification"
+pip install "cad2scan @ git+https://github.com/HessamKaveh/cad2scan"
 ```
 
 ```python
@@ -296,7 +296,7 @@ If you use this code, please cite it (metadata in [`CITATION.cff`](CITATION.cff)
   year    = {2026},
   version = {2.0.0},
   doi     = {10.5281/zenodo.24465869},
-  url     = {https://github.com/HessamKaveh/3d-pointcloud-classification},
+  url     = {https://github.com/HessamKaveh/cad2scan},
   license = {MIT}
 }
 ```

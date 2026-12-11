@@ -20,7 +20,7 @@ sunrgbd = ["opencv-python", "tqdm"]
 cad2scan = "cad2scan.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/HessamKaveh/3d-pointcloud-classification"
+Homepage = "https://github.com/HessamKaveh/cad2scan"
 
 [tool.setuptools]
 packages = ["cad2scan"]

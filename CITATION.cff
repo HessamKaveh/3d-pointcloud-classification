@@ -6,7 +6,7 @@ authors:
   - family-names: Kaveh
     given-names: Hessam
     affiliation: "Istituto Italiano di Tecnologia (IIT)"
-repository-code: "https://github.com/HessamKaveh/3d-pointcloud-classification"
+repository-code: "https://github.com/HessamKaveh/cad2scan"
 license: MIT
 doi: 10.5281/zenodo.24465869
 version: 2.0.0
